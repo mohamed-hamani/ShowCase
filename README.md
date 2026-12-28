@@ -1,3 +1,4 @@
+![ShowCase Logo](logo.png)
 # ShowCase
 ### Plateforme Web de Présentation de Produits
 
